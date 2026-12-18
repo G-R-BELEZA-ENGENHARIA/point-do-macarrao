@@ -131,7 +131,7 @@ grupo("Adicionais do açaí", "VARIAS", "NÃO", [(n, 5) for n in ["Leite condens
 CFG = [
  ("nome", "Point do Macarrão", "Nome que aparece no topo do site."),
  ("slogan", "Sanduicheria e Açaiteria", "Linha abaixo do nome."),
- ("whatsapp", os.environ.get("PDM_WHATS", ""), "WhatsApp que recebe os pedidos, com DDD, só números. Ex.: 62999998888"),
+ ("whatsapp", "62992477831", "WhatsApp que recebe os pedidos, com DDD, só números. Ex.: 62999998888"),
  ("aceitando_pedidos", "SIM", "NÃO fecha os pedidos (o cardápio continua aparecendo)."),
  ("aviso", "", "Recado no topo do site. Ex.: Hoje fechamos às 22h. Deixe vazio para não mostrar."),
  ("horario", "", "Texto do horário de funcionamento. Ex.: Terça a domingo, 18h às 23h30"),
