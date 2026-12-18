@@ -14,7 +14,7 @@ RECORTES = {
  "logo":            ("gourmet",  (38, 8, 362, 330), 360),
  "cat-jantinha":    ("jantinha", (352, 70, 862, 326), 900),
  "cat-burger":      ("gourmet",  (372, 30, 778, 338), 900),
- "cat-sanduiches":  ("sand2",    (372, 60, 790, 322), 900),
+ "cat-sanduiches":  ("sand2",    (372, 60, 768, 322), 900),
  "cat-batatas":     ("batatas",  (330, 20, 830, 283), 900),
  "cat-carne":       ("batatas",  (10, 1300, 760, 1585), 900),
  "cat-macarrao":    ("macarrao", (315, 15, 845, 245), 900),
