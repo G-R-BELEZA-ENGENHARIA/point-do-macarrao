@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Point do Macarrão | Cardápio</title>
+<meta name="description" content="Cardápio digital do Point do Macarrão, sanduicheria e açaiteria. Monte seu pedido e envie pelo WhatsApp.">
+<meta name="theme-color" content="#0c0c0c">
+<meta property="og:title" content="Point do Macarrão | Cardápio">
+<meta property="og:description" content="Monte seu pedido e envie pelo WhatsApp.">
+<meta property="og:image" content="img/icone-512.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="img/icone-192.png">
+<link rel="apple-touch-icon" href="img/icone-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Montserrat:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<header class="topo">
+  <img class="logo" src="img/logo.webp" width="132" height="132" alt="Point do Macarrão, Sanduicheria e Açaiteria">
+  <h1 class="so-leitor">Point do Macarrão: cardápio</h1>
+  <p class="lema">Sabor e qualidade <b>em cada porção!</b></p>
+  <div class="infos" id="infos"></div>
+</header>
+<div class="aviso" id="aviso" hidden></div>
+
+<nav class="nav" aria-label="Categorias">
+  <div class="faixa-balcao" id="faixaBalcao" hidden>
+    <span>MODO BALCÃO</span>
+    <button id="btVendas">Vendas do dia</button>
+    <button id="btSairBalcao">Sair</button>
+  </div>
+  <div class="nav-linha">
+    <label class="busca">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="busca" type="search" placeholder="Buscar no cardápio" autocomplete="off" aria-label="Buscar no cardápio">
+    </label>
+  </div>
+  <div class="cats" id="cats"></div>
+</nav>
+
+<main>
+  <div id="lista"></div>
+  <p class="nada" id="vazio" hidden>Nada encontrado. Tente outra palavra.</p>
+</main>
+
+<footer class="rodape">
+  <p class="lema pequeno">Aqui é sempre bom!</p>
+  <div id="rodapeInfo"></div>
+  <button class="discreto" id="btBalcao">Modo balcão</button>
+</footer>
+
+<button class="barra" id="barra" hidden>
+  <span class="n" id="barraN">0</span>
+  <span id="barraTxt">Ver pedido</span>
+  <span class="t" id="barraT"></span>
+</button>
+
+<div class="folha" id="folhaItem" hidden role="dialog" aria-modal="true" aria-labelledby="itemNome">
+  <div class="fundo" data-fecha></div>
+  <div class="caixa">
+    <div class="cab"><h3 id="itemNome"></h3><button class="fechar" data-fecha aria-label="Fechar">&times;</button></div>
+    <div class="miolo" id="itemMiolo"></div>
+    <div class="pe">
+      <div class="passo"><button id="itemMenos" aria-label="Diminuir">&minus;</button><span id="itemQtd">1</span><button id="itemMais" aria-label="Aumentar">+</button></div>
+      <button class="btn" id="itemAdd"></button>
+    </div>
+  </div>
+</div>
+
+<div class="folha" id="folhaPedido" hidden role="dialog" aria-modal="true" aria-labelledby="pedTitulo">
+  <div class="fundo" data-fecha></div>
+  <div class="caixa">
+    <div class="cab"><h3 id="pedTitulo">Seu pedido</h3><button class="fechar" data-fecha aria-label="Fechar">&times;</button></div>
+    <div class="miolo" id="pedMiolo"></div>
+    <div class="pe" id="pedPe"></div>
+  </div>
+</div>
+
+<div class="folha" id="folhaVendas" hidden role="dialog" aria-modal="true" aria-labelledby="venTitulo">
+  <div class="fundo" data-fecha></div>
+  <div class="caixa">
+    <div class="cab"><h3 id="venTitulo">Vendas do balcão</h3><button class="fechar" data-fecha aria-label="Fechar">&times;</button></div>
+    <div class="miolo" id="venMiolo"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="config.js"></script>
+<script src="dados.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
